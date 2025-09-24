@@ -84,7 +84,7 @@ A modern, immersive web experience chronicling the complete history of ancient C
 
 ```bash
 # Clone the repository
-git clone [your-repo-url]
+git clone [https://github.com/kefimoetaz/The-Rise-and-Fall-of-Carthage]
 cd carthage-website
 
 # Install dependencies
@@ -187,5 +187,6 @@ For questions or suggestions about this historical web experience, please open a
 ---
 
 **"Though Carthage fell, its spirit of exploration, trade, and cultural exchange continues to inspire us today."**
+
 
 *Experience the complete journey of one of history's greatest civilizations.*
